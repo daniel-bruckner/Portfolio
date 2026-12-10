@@ -3,7 +3,6 @@ import gsap from "gsap"
 import useIsMobile from "../../customHook/useIsMobile"
 
 import portrait from "/src/assets/Portrait2.jpg"
-import cv from "/src/assets/Bruckner-CV.pdf" //need to use the pdf in some way or else netlify removes it on build
 
 export default function() {
     const imgRef = useRef(null)
@@ -68,7 +67,6 @@ export default function() {
                         real-world problems, and that are delightful to use. My specialties include HTML, CSS/SCSS, TypeScript, 
                         React JS, and animations (GSAP, AnimeJS)</p>
                     <p className="aboutMe__description">I went to school in HTL Krems with a primary focus on media technology.</p>
-                    <a href={cv} className="aboutMe__btn btn btn--left-to-right-hover">My Resume</a>           
                 </div>
             </div>     
         </div>
